@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Engineering Solutions</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial, sans-serif;
+color:white;
+}
+
+.hero{
+height:100vh;
+background:url("https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=2072&auto=format&fit=crop") center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+position:relative;
+}
+
+.hero::before{
+content:"";
+position:absolute;
+inset:0;
+background:rgba(0,0,0,0.6);
+}
+
+.hero-content{
+position:relative;
+text-align:center;
+}
+
+h1{
+font-size:60px;
+}
+
+span{
+color:#ff6a00;
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+<div class="hero-content">
+<h1>Industrial <span>Power</span></h1>
+</div>
+</section>
+
+</body>
+</html>
